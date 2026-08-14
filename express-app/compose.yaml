@@ -1,1 +1,8 @@
-# Add code here
+services:
+  app:
+    build: .
+    image: om-express-app:latest
+    container_name: om-express-app
+    ports:
+      - "4567:4567"
+    restart: unless-stopped
