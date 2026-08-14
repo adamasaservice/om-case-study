@@ -1,0 +1,18 @@
+apiVersion: scaffolder.backstage.io/v1beta3
+kind: Template
+metadata:
+  name: example-nodejs-template
+  title: Example Node.js Template
+  description: An example template for the scaffolder that creates a file in the temp workspace
+spec:
+  owner: user:guest
+  type: service
+  parameters: []
+  steps:
+    - id: create-file
+      name: Create a file in the temp workspace
+      action: my:custom:action
+      input: {}
+  output:
+    text: ['File created in temp workspace']
+
