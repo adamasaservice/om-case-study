@@ -1,1 +1,13 @@
-# ADD CODE HERE
+FROM node:22-alpine
+
+WORKDIR /app
+
+COPY package*.json ./
+
+RUN npm install
+
+COPY . .
+
+EXPOSE 4567
+
+CMD ["node", "express.js"]

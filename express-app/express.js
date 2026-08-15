@@ -7,6 +7,9 @@ app.get('/', (req, res) => {
   res.send('Hello, Docker!');
 });
 
-app.listen(port, () => {
+// app.listen(port, () => {
+//   console.log(`App running on http://localhost:${port}`);
+// });
+app.listen(port, '0.0.0.0', () => {
   console.log(`App running on http://localhost:${port}`);
 });
